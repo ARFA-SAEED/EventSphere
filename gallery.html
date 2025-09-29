@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EventSphere_Gallery</title>
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      background: #1a1a2e;
+      font-family: 'Poppins', sans-serif;
+      color: #eee;
+    }
+
+
+    /* Gallery Grid Layout */
+    .gallery {
+      max-width: 1100px;
+      margin: 40px auto 80px;
+      padding: 20px;
+      display: grid;
+      border-radius: 10px;
+      grid-template-columns: repeat(6, 1fr);
+      grid-auto-rows: 150px;
+      gap: 15px;
+      margin-top: 100px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(255, 75, 43, 0.3);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 40px rgba(255, 75, 43, 0.6);
+      z-index: 10;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 15px;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    /* Grid item positions */
+    .item1 {
+      grid-column: 1 / 3;
+      grid-row: 1 / 3;
+    }
+
+    .item2 {
+      grid-column: 3 / 5;
+      grid-row: 1 / 2;
+    }
+
+    .item3 {
+      grid-column: 5 / 7;
+      grid-row: 1 / 3;
+    }
+
+    .item4 {
+      grid-column: 3 / 5;
+      grid-row: 2 / 4;
+    }
+
+    .item5 {
+      grid-column: 1 / 3;
+      grid-row: 3 / 5;
+    }
+
+    .item6 {
+      grid-column: 3 / 5;
+      grid-row: 4 / 6;
+    }
+
+    .item7 {
+      grid-column: 5 / 7;
+      grid-row: 3 / 5;
+    }
+
+    .item8 {
+      grid-column: 1 / 4;
+      grid-row: 6 / 8;
+    }
+
+    .item9 {
+      grid-column: 4 / 7;
+      grid-row: 6 / 8;
+    }
+
+    /* New items filling the gaps */
+    .item10 {
+      grid-column: 1 / 2;
+      grid-row: 5 / 6;
+    }
+
+    .item11 {
+      grid-column: 2 / 3;
+      grid-row: 5 / 6;
+    }
+
+    .item12 {
+      grid-column: 3 / 4;
+      grid-row: 5 / 6;
+    }
+
+    .item13 {
+      grid-column: 4 / 5;
+      grid-row: 4 / 5;
+    }
+
+    .item14 {
+      grid-column: 5 / 6;
+      grid-row: 5 / 6;
+    }
+
+    .item15 {
+      grid-column: 6 / 7;
+      grid-row: 5 / 6;
+    }
+
+    .item16 {
+      grid-column: 1 / 2;
+      grid-row: 7 / 8;
+    }
+
+    .item17 {
+      grid-column: 2 / 3;
+      grid-row: 7 / 8;
+    }
+
+    .item18 {
+      grid-column: 3 / 4;
+      grid-row: 7 / 8;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 150px;
+      }
+
+      .gallery-item {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 200px;
+      }
+    }
+
+    .heroo {
+      height: 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: sans-serif;
+      margin-top: 95px;
+      background-image: url(./assets/header_gallery.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+
+    .heroo h1 {
+
+      color: white;
+      padding: 10px;
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .heroo p {
+
+      color: white;
+      padding: 10px;
+      margin: 0;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+
+        <h1 class="sitename">EventSphere</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home<br></a></li>
+          <li><a href="Events.html">Events</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="About_us.html">About us</a></li>
+          <li><a href="Contact_us.html">Contact us</a></li>
+          <li><a href="FAQ.html">FAQ</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="cta-btn d-none d-sm-block" href="#buy-tickets">Login</a>
+
+    </div>
+  </header>
+  <section style="height: 300px;" class="heroo">
+    <h1>GALLERY OF EVENTS</h1>
+    <p style="color: azure;">Explore the gallery of your wishes</p>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-item item1">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+        alt="Cultural Fest" />
+    </div>
+    <div class="gallery-item item2">
+      <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80"
+        alt="Tech Symposium" />
+    </div>
+    <div class="gallery-item item3">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTALulPFtfAt0EB57lRmhtNZkbcVBfG3lLhA&s"
+        alt="People Working" />
+    </div>
+    <div class="gallery-item item4">
+      <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80"
+        alt="Empty Screens" />
+    </div>
+    <div class="gallery-item item5">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80"
+        alt="Person on Laptop" />
+    </div>
+    <div class="gallery-item item6">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+        alt="Code Screen" />
+    </div>
+    <div class="gallery-item item7">
+      <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80"
+        alt="City Lights at Night" />
+    </div>
+    <div class="gallery-item item8">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+        alt="Festival Event" />
+    </div>
+    <div class="gallery-item item9">
+      <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=80"
+        alt="Music Night" />
+    </div>
+
+    <!-- Filling the gaps -->
+    <div class="gallery-item item10">
+      <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=800&q=80"
+        alt="Speaker" />
+    </div>
+    <div class="gallery-item item11">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+        alt="Conference" />
+    </div>
+
+
+    <div class="gallery-item item14">
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80"
+        alt="Team Meeting" />
+    </div>
+    <div class="gallery-item item15">
+      <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=800&q=80"
+        alt="Networking" />
+    </div>
+
+  </section>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">EventsSphere</span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>Aptech Metro Stargate</p>
+              <p>Pakistan, PK 535022</p>
+              <p class="mt-3"><strong>Phone:</strong> <span>03353126010</span></p>
+              <p><strong>Email:</strong> <span>EventSphere@example.com</span></p>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="./index.php">Home</a></li>
+              <li><a href="About_us.php">About us</a></li>
+              <li><a href="Contact_us.php">Contact us</a></li>
+              <li><a href="Events.php">Events</a></li>
+              <li><a href="Feedback.php">Feedback</a></li>
+              <li><a href="FAQ.php">FAQ</a></li>
+              <li><a href="gallery.php">Gallery</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Events</h4>
+            <ul>
+              <li><a href="#">Cultural Day</a></li>
+              <li><a href="#">Indepndence Day</a></li>
+              <li><a href="#">College Fest</a></li>
+              <li><a href="#">Litrature Day</a></li>
+              <li><a href="#">Painting Competition</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Event Sponsers</h4>
+            <ul>
+              <li><a href="#">myob</a></li>
+              <li><a href="#">BELIMO</a></li>
+              <li><a href="#">LifeGroups</a></li>
+              <li><a href="#">Grabyo</a></li>
+              <li><a href="#">Citrus etc</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Presenters</h4>
+            <ul>
+              <li><a href="#">Walter White</a></li>
+              <li><a href="#">Hubert Hilthe</a></li>
+              <li><a href="#">Amanda Jepson</a></li>
+              <li><a href="#">William Anderson etc</a></li>
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright text-center">
+      <div class="container d-flex flex-column flex-lg-row justify-content-center  align-items-center">
+
+        <div>
+          © Copyright 2025 <strong><span>EventsSphere</span></strong>. All Rights Reserved
+        </div>
+
+
+
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script>function initMap() {
+      // Fixed location (Aptech Metro Star Gate)
+      const fixedLocation = { lat: 24.887269, lng: 67.149250 };
+
+      // Initialize the map
+      const map = new google.maps.Map(document.getElementById("map"), {
+        zoom: 15,
+        center: fixedLocation
+      });
+
+      // Add marker
+      const marker = new google.maps.Marker({
+        position: fixedLocation,
+        map: map,
+        title: "Aptech Metro Star Gate"
+      });
+    }</script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

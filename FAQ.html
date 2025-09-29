@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - College Events Management</title>
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    /* Smooth, subtle animated pastel body background */
+    body {
+      background: linear-gradient(-45deg, #fff8f0, #f0f9ff, #fdf2f8, #f0fff4);
+      background-size: 400% 400%;
+      animation: softPastelBG 18s ease infinite;
+    }
+
+    @keyframes softPastelBG {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .heroo {
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: sans-serif;
+      background-image: url(https://media.istockphoto.com/id/1471673764/vector/blue-glowing-wavy-neon-lines-abstract-background.jpg?s=612x612&w=0&k=20&c=1TwlnJ8DIvm3Tq9qtsNI3YQTDpyZRaNhRHImhPhuAQs=);
+      background-repeat: no-repeat;
+      background-size: cover;
+      object-fit: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .heroo h1 {
+      font-size: 2.5em;
+      margin: 0;
+      padding: 10px;
+    }
+
+    .heroo p {
+      font-size: 1.2em;
+      margin: 0;
+      padding: 10px;
+    }
+
+    /* Section Title */
+    .section-title {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0e1b4d;
+    }
+
+    .section-title p {
+      font-size: 15px;
+      color: #555;
+      margin-top: 8px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Info Cards */
+    .info-card {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      background: #fff;
+      transition: transform 0.3s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .info-card .icon-circle {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: #f82249;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      color: #fff;
+      font-size: 28px;
+    }
+
+    .info-card h4 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #0e1b4d;
+    }
+
+    .info-card p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      margin: 60px auto;
+      max-width: 900px;
+    }
+
+    .faq-section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0e1b4d;
+      font-weight: 700;
+    }
+
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+
+    /* restore default Bootstrap arrow */
+    .accordion-button::after {
+      display: inline-block !important;
+    }
+
+    .accordion-body {
+      border: 1px solid #f82249;
+      border-top: none;
+      color: #0e1b4d;
+    }
+
+    .form-control:focus {
+      box-shadow: none !important;
+      border-color: #0e1b4d !important;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <!-- Hero -->
+  <section style="height: 300px;" class="heroo">
+    <h1 class="text-white">Have Queries?</h1>
+    <p>Resolve your queries with EventSphere help center</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <div class="container faq-section">
+    <h3>Frequently Asked Questions</h3>
+    <div class="accordion" id="faqAccordion">
+
+      <!-- FAQ 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1Content"
+            aria-expanded="true">
+            How do I register for an event?
+          </button>
+        </h2>
+        <div id="faq1Content" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            You can register through our official portal. Log in with your student ID and select the event you want to
+            participate in.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq2Content" aria-expanded="false">
+            Can non-students attend college events?
+          </button>
+        </h2>
+        <div id="faq2Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Most events are for students only, but cultural and public events may allow external guests with prior
+            approval.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq3Content" aria-expanded="false">
+            How can I volunteer for an event?
+          </button>
+        </h2>
+        <div id="faq3Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Visit the volunteering section of our website, fill out the interest form, and our team will contact you.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq4Content" aria-expanded="false">
+            Where can I see the event schedule?
+          </button>
+        </h2>
+        <div id="faq4Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            The full event schedule is available under the "Events" section of our portal. You can also download the
+            calendar in PDF format.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq5Content" aria-expanded="false">
+            How do I get certificates after participating?
+          </button>
+        </h2>
+        <div id="faq5Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Certificates will be emailed to registered participants within 7 working days after the event ends.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - College Events Management</title>
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    /* Smooth, subtle animated pastel body background */
+    body {
+      background: linear-gradient(-45deg, #fff8f0, #f0f9ff, #fdf2f8, #f0fff4);
+      background-size: 400% 400%;
+      animation: softPastelBG 18s ease infinite;
+    }
+
+    @keyframes softPastelBG {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .heroo {
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: sans-serif;
+      background-image: url(https://media.istockphoto.com/id/1471673764/vector/blue-glowing-wavy-neon-lines-abstract-background.jpg?s=612x612&w=0&k=20&c=1TwlnJ8DIvm3Tq9qtsNI3YQTDpyZRaNhRHImhPhuAQs=);
+      background-repeat: no-repeat;
+      background-size: cover;
+      object-fit: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .heroo h1 {
+      font-size: 2.5em;
+      margin: 0;
+      padding: 10px;
+    }
+
+    .heroo p {
+      font-size: 1.2em;
+      margin: 0;
+      padding: 10px;
+    }
+
+    /* Section Title */
+    .section-title {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0e1b4d;
+    }
+
+    .section-title p {
+      font-size: 15px;
+      color: #555;
+      margin-top: 8px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Info Cards */
+    .info-card {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      background: #fff;
+      transition: transform 0.3s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .info-card .icon-circle {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: #f82249;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      color: #fff;
+      font-size: 28px;
+    }
+
+    .info-card h4 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #0e1b4d;
+    }
+
+    .info-card p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      margin: 60px auto;
+      max-width: 900px;
+    }
+
+    .faq-section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0e1b4d;
+      font-weight: 700;
+    }
+
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+
+    /* restore default Bootstrap arrow */
+    .accordion-button::after {
+      display: inline-block !important;
+    }
+
+    .accordion-body {
+      border: 1px solid #f82249;
+      border-top: none;
+      color: #0e1b4d;
+    }
+
+    .form-control:focus {
+      box-shadow: none !important;
+      border-color: #0e1b4d !important;
+    }
+  </style>
+</head>
+
+<body>
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+
+        <h1 class="sitename">EventSphere</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home<br></a></li>
+          <li><a href="Events.html">Events</a></li>
+          <li><a href="gallery.html" >Gallery</a></li>
+          <li><a href="About_us.html">About us</a></li>
+          <li><a href="Contact_us.html">Contact us</a></li>
+          <li><a href="FAQ.html" class="active">FAQ</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="cta-btn d-none d-sm-block" href="#buy-tickets">Login</a>
+
+    </div>
+  </header>
+  <!-- Hero -->
+  <section style="height: 300px;" class="heroo">
+    <h1>EventSphere Help Center</h1>
+    <p>Resolve your queries with EventSphere help center</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <div class="container faq-section">
+    <h3>Frequently Asked Questions</h3>
+    <div class="accordion" id="faqAccordion">
+
+      <!-- FAQ 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1Content"
+            aria-expanded="true">
+            How do I register for an event?
+          </button>
+        </h2>
+        <div id="faq1Content" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            You can register through our official portal. Log in with your student ID and select the event you want to
+            participate in.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq2Content" aria-expanded="false">
+            Can non-students attend college events?
+          </button>
+        </h2>
+        <div id="faq2Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Most events are for students only, but cultural and public events may allow external guests with prior
+            approval.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq3Content" aria-expanded="false">
+            How can I volunteer for an event?
+          </button>
+        </h2>
+        <div id="faq3Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Visit the volunteering section of our website, fill out the interest form, and our team will contact you.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq4Content" aria-expanded="false">
+            Where can I see the event schedule?
+          </button>
+        </h2>
+        <div id="faq4Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            The full event schedule is available under the "Events" section of our portal. You can also download the
+            calendar in PDF format.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#faq5Content" aria-expanded="false">
+            How do I get certificates after participating?
+          </button>
+        </h2>
+        <div id="faq5Content" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Certificates will be emailed to registered participants within 7 working days after the event ends.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
